@@ -1,2 +1,19 @@
 const form = document.querySelector("#contact-form");
 form.addEventListener("submit", function (event) {
+  event.preventDefault();
+  const nameInput = document.querySelector("#name");
+  const emailInput = document.querySelector("#email");
+  const nameError = document.querySelector("#name-error");
+  const emailError = document.querySelector("#email-error");
+  let hasError = false;
+  if (nameInput.value.trim() === "") {
+    nameError.textContent = "Please enter your name.";
+    hasError = true;
+  } else {
+    nameError.textContent = "";
+  }
+  if (emailInput.value.trim() === "") {
+    emailError.textContent = "Please enter a valid email address.";
+    hasError = true;
+  } else {
+    emailError.textContent = ""
