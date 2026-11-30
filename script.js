@@ -20,3 +20,15 @@ form.addEventListener("submit", function (event) {
   }
   if (hasError) return; 
   });
+const toggleButton = document.querySelector("#toggle-projects");
+const projectDetails = document.querySelector("#project-details");
+if (toggleButton && projectDetails) {
+  toggleButton.addEventListener("click", function () {
+    const isExpanded = toggleButton.getAttribute("aria-expanded") === "true";
+    projectDetails.hidden = isExpanded;
+    toggleButton.setAttribute("aria-expanded", String(!isExpanded) );
+    toggleButton.textContent = isExpanded
+    ? "Show project details"
+      : "Hide project details";
+  });
+}
