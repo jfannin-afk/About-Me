@@ -1,4 +1,5 @@
 const form = document.querySelector("#contact-form");
+if (form) {
 form.addEventListener("submit", function (event) {
   event.preventDefault();
   const nameInput = document.querySelector("#name");
@@ -19,8 +20,8 @@ form.addEventListener("submit", function (event) {
     emailError.textContent = ""; 
   }
   if (hasError) return;
-}
   });
+}
 
 const toggleButton = document.querySelector("#toggle-projects");
 const projectDetails = document.querySelector("#project-details");
