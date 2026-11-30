@@ -18,8 +18,10 @@ form.addEventListener("submit", function (event) {
   } else {
     emailError.textContent = ""; 
   }
-  if (hasError) return; 
+  if (hasError) return;
+}
   });
+
 const toggleButton = document.querySelector("#toggle-projects");
 const projectDetails = document.querySelector("#project-details");
 if (toggleButton && projectDetails) {
