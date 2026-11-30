@@ -68,3 +68,49 @@ if (toggleButton && projectDetails) {
       : "Hide project details";
   });
 }
+const messageButton = document.querySelector("#message-button");
+
+if (messageButton) {
+  messageButton.addEventListener("click", function () {
+    document.querySelector("#message-copy").textContent =
+      "Thanks for exploring my portfolio!";
+  });
+}
+
+const styleInput = document.querySelector("#style-input");
+
+if (styleInput) {
+  const stylePreview = document.querySelector("#style-preview");
+
+  styleInput.addEventListener("input", function () {
+    const hasText = styleInput.value.trim() !== "";
+    styleInput.style.backgroundColor = hasText ? "#E0FFFF" : "white";
+    styleInput.style.border = hasText
+      ? "3px solid #243447"
+      : "1px solid #243447";
+    stylePreview.textContent = hasText
+      ? styleInput.value
+      : "Your text preview will appear here.";
+  });
+}
+
+const ideaForm = document.querySelector("#idea-form");
+
+if (ideaForm) {
+  const ideaInput = document.querySelector("#idea-input");
+  const ideaList = document.querySelector("#idea-list");
+
+  ideaForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const ideaText = ideaInput.value.trim();
+    if (ideaText === "") return;
+
+    const item = document.createElement("li");
+    item.textContent = ideaText;
+    ideaList.appendChild(item);
+
+    ideaInput.value = "";
+    ideaInput.focus();
+  });
+}
