@@ -16,5 +16,6 @@ form.addEventListener("submit", function (event) {
     emailError.textContent = "Please enter a valid email address.";
     hasError = true;
   } else {
-    emailError.textContent = ""; 
+    emailError.textContent = ""; }
+  if (hasError) return; {
   });
