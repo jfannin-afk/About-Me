@@ -3,36 +3,54 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="preconnect" href="https//fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Playfair+Display:wght@700display=swap" rel="stylesheet">
-  <title>Home, Jaquavia Fannin</title>
+  <meta name="description" content="Jaquavia Fannin's Information Technology portfolio and web development projects.">
+  <title>Home | Jaquavia Fannin</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="index.html">Home</a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <a class="site-name" href="index.html">Jaquavia Fannin</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
       <a href="projects.html">Projects</a>
       <a href="about.html">About/Contact</a>
     </nav>
   </header>
-
-  <main>
-    <h1>Welcome to My Portfolio</h1>
-
-    <section>
-      <h2>Featured Work</h2>
-      <button id="toggle-projects" type="button" aria-expanded="true" aria-controls="project-details">Hide project details</button>
-      <p>Examples of my projects will appear here.</p>
-      <h3>Project Highlights</h3>
-      <p id="project-details">Tools and skills demonstrated in my selected projects.</p>
+  <main id="main-content" class="page-shell">
+    <section class="hero" aria-labelledby="welcome-heading">
+      <p class="eyebrow">Information Technology student · Web development</p>
+      <h1 id="welcome-heading">Hello, I’m Jaquavia.</h1>
+      <p class="hero-copy">I’m learning to build websites that are clear, useful, and welcoming to everyone. This portfolio shares the projects and skills I’m developing along the way.</p>
+      <a class="button-link" href="projects.html">Explore my projects</a>
+    </section>
+    <section class="content-section" aria-labelledby="focus-heading">
+      <h2 id="focus-heading">What I’m learning</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Building with HTML</h3>
+          <p>I use meaningful page structure, headings, links, and labeled form fields to make information easier to navigate.</p>
+        </article>
+        <article class="card">
+          <h3>Styling with CSS</h3>
+          <p>I practice readable colors, consistent spacing, and layouts that adapt to phones, tablets, and larger screens.</p>
+        </article>
+        <article class="card">
+          <h3>Adding JavaScript</h3>
+          <p>I use small interactions to make a page more useful, such as showing project details and checking a contact form.</p>
+        </article>
+      </div>
+    </section>
+    <section class="content-section featured-work" aria-labelledby="featured-heading">
+      <h2 id="featured-heading">Featured work</h2>
+      <p>This portfolio is my current web development project. It brings together the HTML, CSS, accessibility, and JavaScript skills I’m practicing.</p>
+      <button id="toggle-projects" type="button" aria-expanded="false" aria-controls="project-details">Show project details</button>
+      <div id="project-details" hidden>
+        <p>The site includes three linked pages, a responsive layout, an accessible contact form with inline validation, and a button that loads a cat fact from a public API.</p>
+      </div>
     </section>
   </main>
-
-  <footer>
-    <p>Jaquavia Fannin</p>
-  </footer>
-  <script src="script.js" defer></script> 
+  <footer class="site-footer"><p>© 2026 Jaquavia Fannin · Student portfolio draft</p></footer>
 </body>
 </html>
