@@ -3,50 +3,73 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Project, Jaquavia Fannin</title>
+  <meta name="description" content="Web development projects and JavaScript practice by Jaquavia Fannin.">
+  <title>Projects | Jaquavia Fannin</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <header>
-    <nav>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <a class="site-name" href="index.html">Jaquavia Fannin</a>
+    <nav aria-label="Main navigation">
       <a href="index.html">Home</a>
-      <a href="projects.html">Projects</a>
+      <a href="projects.html" aria-current="page">Projects</a>
       <a href="about.html">About/Contact</a>
     </nav>
   </header>
-
-  <main>
-    <h1>My Projects</h1>
-
-    <section>
-      <h2>Selected Work</h2>
-      <p>This section will showcase projects I completed during my Web Development Class.</p>
-      <h3>Web Development Project</h3>
-      <p>A description of this website, the tools used to build it, and the skills demonstrated will go here.</p>
+  <main id="main-content" class="page-shell">
+    <header class="page-intro">
+      <p class="eyebrow">Learning by making</p>
+      <h1>Projects & practice</h1>
+      <p>These examples show how I’m using HTML, CSS, and JavaScript in my Information Technology coursework. I’m building the site step by step and improving it as I learn.</p>
+    </header>
+    <section class="content-section" aria-labelledby="work-heading">
+      <h2 id="work-heading">Current work</h2>
+      <div class="card-grid">
+        <article class="card project-card">
+          <p class="card-label">Portfolio · HTML and CSS</p>
+          <h3>My portfolio website</h3>
+          <p>I created a small multi-page site to introduce myself and share my work. The pages use the same navigation and visual style, with a layout that adjusts for smaller screens.</p>
+          <h4>What I practiced</h4>
+          <ul><li>Organizing content with headings and sections</li><li>Linking pages with clear navigation</li><li>Using responsive CSS and visible keyboard focus</li></ul>
+        </article>
+        <article class="card project-card">
+          <p class="card-label">Portfolio feature · Forms and accessibility</p>
+          <h3>Contact form with helpful feedback</h3>
+          <p>The About/Contact page has labeled name, email, subject, and message fields. JavaScript checks each field, explains what needs attention, and clears the message as the visitor corrects it.</p>
+          <p>A separate button requests a cat fact from a public API and displays it on the page.</p>
+          <a href="about.html">See the contact form</a>
+        </article>
+      </div>
     </section>
-    <section>
-  <h2>JavaScript Demo</h2>
-
-  <button id="message-button" type="button">Change the message</button>
-  <p id="message-copy" aria-live="polite">The message will change when you click the button.</p>
-
-  <label for="style-input">Type here to change the input style:</label>
-  <input id="style-input" type="text">
-  <p id="style-preview" aria-live="polite">Your text preview will appear here.</p>
-
-  <h3>My idea list</h3>
-  <form id="idea-form">
-    <label for="idea-input">New idea</label>
-    <input id="idea-input" type="text" required>
-    <button type="submit">Add idea</button>
-  </form>
-  <ul id="idea-list" aria-live="polite"></ul>
-</section>
+    <section class="content-section demo-panel" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Try my JavaScript practice</h2>
+      <p>These small examples update the page as you interact with them.</p>
+      <div class="card-grid demo-grid">
+        <article class="card">
+          <h3>Update a message</h3>
+          <button id="message-button" type="button">Change the message</button>
+          <p id="message-copy" aria-live="polite">Click the button to see a new message.</p>
+        </article>
+        <article class="card">
+          <h3>Live text preview</h3>
+          <label for="style-input">Type a short message</label>
+          <input id="style-input" type="text" autocomplete="off" aria-describedby="style-preview">
+          <p id="style-preview" aria-live="polite">Your typed text will appear here.</p>
+        </article>
+        <article class="card">
+          <h3>Make an idea list</h3>
+          <form id="idea-form">
+            <label for="idea-input">Add an idea</label>
+            <input id="idea-input" type="text" autocomplete="off" required>
+            <button type="submit">Add idea</button>
+          </form>
+          <ul id="idea-list" aria-live="polite"></ul>
+        </article>
+      </div>
+    </section>
   </main>
-
-  <footer>
-    <p>Jaquavia Fannin</p>
-  </footer>
-  <script src="script.js" defer></script>
+  <footer class="site-footer"><p>© 2026 Jaquavia Fannin · Student portfolio draft</p></footer>
 </body>
 </html>
