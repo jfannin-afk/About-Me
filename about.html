@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -15,31 +14,42 @@
       <a href="about.html">About/Contact</a>
     </nav>
   </header>
-
   <main>
     <h1>About Me</h1>
-
     <section>
       <h2>Background</h2>
       <p>I am an Information Technology student building skills in web development and learning how to create organized, user-friendly websites.</p>
       <h3>Contact Information</h3>
       <p>Email: JFannin@my.campus.edu</p>
-      <H2>Contact Me</H2>
+      <section aria-labelledby="cat-fact-heading">
+        <h2 id="cat-fact-heading">Need a quick cat fact?</h2>
+        <p>Click the button to get a fun fact from a public API.</p>
+        <button id="cat-fact-button" type="button">Get a cat fact</button>
+        <p id="cat-fact-result" role="status" aria-live="polite">Your cat fact will show here.</p>
+      </section>
+      <h2>Contact Me</h2>
       <form id="contact-form" novalidate>
-        <label for="name">Name (required)</label>
-        <input id="name" name="name" type="text" required aria-describedby="name-error">
-        <p id="name-error" aria-live="polite"></p>
-        <label for="email">Email address (required)</label>
-        <input id="email" name="email" type="email" required aria-describedby="email-error">
-        <p id="email-error" aria-live="polite"></p>
+        <fieldset>
+          <legend>Your message</legend>
+          <label for="name">Name <span>(required)</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+          <p class="error-message" id="name-error" aria-live="polite"></p>
+          <label for="email">Email address <span>(required)</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+          <p class="error-message" id="email-error" aria-live="polite"></p>
+          <label for="subject">Subject <span>(required)</span></label>
+          <input id="subject" name="subject" type="text" required aria-describedby="subject-error">
+          <p class="error-message" id="subject-error" aria-live="polite"></p>
+          <label for="message">Message <span>(required)</span></label>
+          <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+          <p class="error-message" id="message-error" aria-live="polite"></p>
+        </fieldset>
         <button type="submit">Send message</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
       </form>
     </section>
   </main>
-
-  <footer>
-    <p>Jaquavia Fannin</p>
-  </footer>
+  <footer><p>Jaquavia Fannin</p></footer>
   <script src="script.js" defer></script>
 </body>
 </html>
